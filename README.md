@@ -1,5 +1,10 @@
 # Password Hashing & Dictionary Lookup Lab
 
+**Historical source snapshot:** [2026-12-12 (1ed69e5)](https://github.com/abdullahsoomro/info-sec/commit/1ed69e5a1f7133602a3469c4e913ce7b95fc12f1). This README is a retrospective description of that revision, not a claim that documentation or deployment existed on that date.
+
+## Learning workflow and scope
+This is an information-security teaching lab, not an ML experiment. Students examine the provided synthetic classroom CSV files, compare the difference between unsalted deterministic hashes and salted records, then explain defensive password-storage design. The goal is to understand why modern adaptive salted password hashing is necessary, not to test real credentials. Use exclusively instructor-provided lab data and authorized environments. No notebook, model training, or production authentication service is included.
+
 An educational cybersecurity lab resource demonstrating **precomputed hash lookup tables**, **dictionary attacks**, and why unsalted fast cryptographic hashes (`MD5` and `SHA-256`) are unsafe for storing user passwords.
 
 ## Overview
